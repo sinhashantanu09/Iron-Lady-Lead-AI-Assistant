@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Iron Lady Lead AI Assistant",
+  "description": "An internal operations tool for Iron Lady to analyze customer enquiries, classify intent levels, and generate empowering follow-up messages using the Gemini 3 Flash model.",
+  "requestFramePermissions": []
+}
